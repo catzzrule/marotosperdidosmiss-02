@@ -209,6 +209,31 @@ h2{font:600 clamp(29px,5.8vw,49px) Cinzel,Georgia,serif;line-height:1.18;color:#
 .interlude .alert.in{animation:alertGlow 2.6s ease 1.4s}
 @keyframes alertGlow{40%{text-shadow:0 0 24px #f3c77a,0 2px 8px #000a;color:#fff0cc}}
 .interlude .p.last{font-style:italic;color:#e4c58e;margin-top:4px}
+
+/* ---------- contato dos trouxas ---------- */
+.contact{margin:30px auto 0;max-width:440px;padding:18px 14px;border-top:1px solid #a8794088;border-bottom:1px solid #a8794088;transition:opacity 1.4s ease .4s,filter 1.4s ease .4s}
+.contact .ct{display:block;margin-bottom:10px;font:600 10.5px Cinzel,serif;letter-spacing:.2em;text-transform:uppercase;color:#dcb878}
+.contact .cv{display:block;font:italic clamp(17px,3.6vw,21px) 'IM Fell English',Georgia,serif;color:#f0dcb8}
+.contact a{color:#f6dca6}
+.contact.locked{opacity:0!important;filter:blur(6px)}
+@media(prefers-reduced-motion:reduce){.contact.locked{opacity:1!important;filter:none}}
+
+.interlude .ititle{font-size:clamp(24px,5.2vw,40px);margin:0 0 20px}
+.interlude .alert{margin-top:14px}
+.interlude .sign{margin:26px auto 0;font:italic clamp(24px,5.4vw,34px) 'IM Fell English',Georgia,serif;color:#f6dca6;text-shadow:0 0 16px #e9b86a55,0 2px 8px #000a}
+.interlude .sign:before,.interlude .sign:after{content:"";display:inline-block;width:34px;height:1px;background:#c99a54;vertical-align:middle;margin:0 12px;opacity:.7}
+
+@media(max-width:600px){
+  .interlude .content{padding-top:18px;padding-bottom:78px}
+  .interlude .ornament{margin:14px auto 16px}
+  .interlude .artifact{width:58px;height:58px;margin-bottom:14px}
+  .interlude .ititle{font-size:clamp(22px,6.2vw,28px);margin:0 0 14px}
+  .interlude .q{font-size:clamp(21px,5.6vw,26px);margin:0 auto 14px}
+  .interlude .p{font-size:clamp(17px,4.6vw,20px);line-height:1.45;margin-bottom:6px}
+  .interlude .alert{margin:16px auto;padding:11px 8px;font-size:clamp(14px,3.9vw,16px)}
+  .interlude .sign{margin-top:16px;font-size:clamp(22px,6vw,27px)}
+  .interlude .scroll-next{margin-top:26px}
+}
 </style>
 </head>
 <body>
@@ -349,6 +374,7 @@ h2{font:600 clamp(29px,5.8vw,49px) Cinzel,Georgia,serif;line-height:1.18;color:#
 <h2 class="final-title">Aviso do Ministério da Magia</h2>
 <p class="clue-text">As suspeitas estão sob um rigoroso juramento de silêncio. Tentativas de suborno, chantagem emocional ou utilização de Veritaserum não serão suficientes para fazê-las revelar seus segredos.</p>
 <p class="final-note">Embora uma delas possa ser facilmente subornada com doces.</p>
+<div class="contact"><span class="ct">Contato das trouxas</span><span class="cv">Samantha</span></div>
 <div class="scroll-next">FIM DA COMUNICAÇÃO ✦</div>
 </div><div class="waves"><i></i><i></i><i></i></div>
 </section>
